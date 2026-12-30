@@ -1,0 +1,450 @@
+{
+ "version": "skeleton-1227",
+ "source": "tools/gen-skeleton-screens.mjs ← h5-layout.json states/elements（memeov 子树）",
+ "screen": "S4_鬼脸小窗装裱",
+ "skeleton": true,
+ "note": "骨架清单：文字/面板/热区按 H5 真源对位；素材图未到，sprite 缺省不上图；上线前须换实素材并复跑 check-ui。",
+ "basis": {
+  "canvas": [
+   750,
+   1472
+  ],
+  "from": [
+   390,
+   844
+  ],
+  "scale": 1.9230769230769231
+ },
+ "adapt": {
+  "mainline_design": [
+   390,
+   844
+  ],
+  "policy": "SHOW_ALL（fitWidth+fitHeight）",
+  "k": 0.52,
+  "to_cocos": "localX=(x-375)*k ; localY=(736-y)*k（整棵 UI 子树 scale=k 一次，子节点仍用 750 基准坐标）",
+  "safe_area": "顶栏带 y∈[0,150] 挂顶部 Widget；44 逻辑 px 热区 = 85 设计 px（已对 Button 扩边）"
+ },
+ "assetRoot": "fx-assets/s4/",
+ "layers": [
+  {
+   "name": "L0_base",
+   "z": 0,
+   "nodes": [
+    {
+     "name": "bg",
+     "type": "Panel",
+     "center": [
+      375,
+      736
+     ],
+     "size": [
+      750,
+      1472
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 0,
+     "fill": "#F5EFE3FF"
+    }
+   ]
+  },
+  {
+   "name": "L1_panel",
+   "z": 30,
+   "nodes": [
+    {
+     "name": "memeov",
+     "type": "Panel",
+     "center": [
+      375,
+      736
+     ],
+     "size": [
+      750,
+      1472
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 30,
+     "radius": 0,
+     "fill": "#F5E9D0FF",
+     "img": true
+    },
+    {
+     "name": "memePreviewWrap",
+     "type": "Panel",
+     "center": [
+      375,
+      392
+     ],
+     "size": [
+      492,
+      492
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 30,
+     "radius": 12,
+     "fill": "#FBF3E0FF"
+    },
+    {
+     "name": "memeBlank",
+     "type": "Panel",
+     "center": [
+      192,
+      790
+     ],
+     "size": [
+      288,
+      131
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 30,
+     "radius": 12,
+     "fill": "#FBF3E0FF"
+    }
+   ]
+  },
+  {
+   "name": "L2_hot",
+   "z": 40,
+   "nodes": [
+    {
+     "name": "btnMemeClear",
+     "type": "Button",
+     "center": [
+      642,
+      785
+     ],
+     "size": [
+      85,
+      85
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 40,
+     "hit": {
+      "shape": "rect",
+      "w": 85,
+      "h": 85
+     },
+     "text": "✕",
+     "fill": "#FBF3E0FF"
+    },
+    {
+     "name": "btnMemeShuffle",
+     "type": "Button",
+     "center": [
+      209,
+      954
+     ],
+     "size": [
+      321,
+      100
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 40,
+     "hit": {
+      "shape": "rect",
+      "w": 321,
+      "h": 100
+     },
+     "text": "换一句",
+     "fill": "#FBF3E0FF"
+    },
+    {
+     "name": "btnMemeFace",
+     "type": "Button",
+     "center": [
+      541,
+      967
+     ],
+     "size": [
+      321,
+      100
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 40,
+     "hit": {
+      "shape": "rect",
+      "w": 321,
+      "h": 100
+     },
+     "text": "换张脸",
+     "fill": "#FBF3E0FF"
+    },
+    {
+     "name": "btnMemeGrid",
+     "type": "Button",
+     "center": [
+      375,
+      1098
+     ],
+     "size": [
+      654,
+      100
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 40,
+     "hit": {
+      "shape": "rect",
+      "w": 654,
+      "h": 100
+     },
+     "text": "凑一套九宫格",
+     "fill": "#FBF3E0FF"
+    },
+    {
+     "name": "btnMemeSave",
+     "type": "Button",
+     "center": [
+      156,
+      1260
+     ],
+     "size": [
+      215,
+      100
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 40,
+     "hit": {
+      "shape": "rect",
+      "w": 215,
+      "h": 100
+     },
+     "text": "存进豆藏"
+    },
+    {
+     "name": "btnMemeCopy",
+     "type": "Button",
+     "center": [
+      379,
+      1260
+     ],
+     "size": [
+      208,
+      100
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 40,
+     "hit": {
+      "shape": "rect",
+      "w": 208,
+      "h": 100
+     },
+     "text": "复制文案",
+     "fill": "#FBF3E0FF"
+    },
+    {
+     "name": "btnMemeBack",
+     "type": "Button",
+     "center": [
+      598,
+      1260
+     ],
+     "size": [
+      208,
+      100
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 40,
+     "hit": {
+      "shape": "rect",
+      "w": 208,
+      "h": 100
+     },
+     "text": "← 返回来处",
+     "fill": "#FBF3E0FF"
+    }
+   ]
+  },
+  {
+   "name": "L3_text",
+   "z": 42,
+   "nodes": [
+    {
+     "name": "memeTitle",
+     "type": "Text",
+     "center": [
+      375,
+      59
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "做张鬼脸图",
+     "fs": 46,
+     "color": "#9C1E0EFF",
+     "weight": 500
+    },
+    {
+     "name": "memeCount",
+     "type": "Text",
+     "center": [
+      375,
+      113
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "词库加载中 · 点一下换一句",
+     "fs": 25,
+     "color": "#5E3A22FF",
+     "weight": 500
+    },
+    {
+     "name": "btnMemeClear_lb",
+     "type": "Text",
+     "center": [
+      642,
+      785
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "✕",
+     "fs": 35,
+     "color": "#9C1E0EFF"
+    },
+    {
+     "name": "btnMemeShuffle_lb",
+     "type": "Text",
+     "center": [
+      209,
+      954
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "换一句",
+     "fs": 33,
+     "color": "#9C1E0EFF"
+    },
+    {
+     "name": "btnMemeFace_lb",
+     "type": "Text",
+     "center": [
+      541,
+      967
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "换张脸",
+     "fs": 33,
+     "color": "#9C1E0EFF"
+    },
+    {
+     "name": "btnMemeGrid_lb",
+     "type": "Text",
+     "center": [
+      375,
+      1098
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "凑一套九宫格",
+     "fs": 33,
+     "color": "#9C1E0EFF"
+    },
+    {
+     "name": "btnMemeSave_lb",
+     "type": "Text",
+     "center": [
+      156,
+      1260
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "存进豆藏",
+     "fs": 27,
+     "color": "#FFF6E4FF"
+    },
+    {
+     "name": "btnMemeCopy_lb",
+     "type": "Text",
+     "center": [
+      379,
+      1260
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "复制文案",
+     "fs": 27,
+     "color": "#9C1E0EFF"
+    },
+    {
+     "name": "btnMemeBack_lb",
+     "type": "Text",
+     "center": [
+      598,
+      1260
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "← 返回来处",
+     "fs": 27,
+     "color": "#9C1E0EFF"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "fromElements": 19,
+  "panels": 3,
+  "hots": 7,
+  "texts": 9
+ }
+}

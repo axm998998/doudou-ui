@@ -1,0 +1,521 @@
+{
+  "version": "v3.1-D9-12layer-clean",
+  "source": "D9 s3_split/s3_layers.json 12 层真源（三段合成：下段/独立豆层/上段，叠回 MAE 4e-05）+ 20 个保留节点",
+  "basis": {
+    "canvas": [
+      750,
+      1472
+    ],
+    "origin": "top-left",
+    "unit": "1x px"
+  },
+  "adapt": {
+    "mainline_design": [
+      390,
+      844
+    ],
+    "policy": "SHOW_ALL（fitWidth+fitHeight）",
+    "k": 0.52,
+    "to_cocos": "localX=(x-375)*k ; localY=(736-y)*k（整棵 UI 子树 scale=k 一次，子节点仍用 750 基准坐标）",
+    "anchor_convention": "同 S2_单挑-节点表.json：圆键 92×100 锚点 (0.5,0.54)；五键 240×250 锚点 (0.5,0.464)",
+    "safe_area": "顶栏带 y∈[0,150] 挂顶部 Widget；控制台/五键/状态胶囊挂底部 Widget；中段不挂",
+    "show_all_offsets": "390×844：屏上 px = 39.28 + 基准×0.52",
+    "bgFit": "k",
+    "bg_rule": "整屏底图与清单节点同为 750x1472 坐标系、按 k 一次缩放；禁 cover 二次缩放（D9）"
+  },
+  "assetRoot": "fx-assets/s3/",
+  "layers": [
+    {
+      "name": "L00_base",
+      "z": 0,
+      "nodes": [
+        {
+          "name": "bg",
+          "type": "Sprite",
+          "center": [
+            375,
+            736
+          ],
+          "size": [
+            750,
+            1472
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "z": 0,
+          "sprite": "bg/base_lower.png"
+        }
+      ]
+    },
+    {
+      "name": "S3_bean",
+      "z": 20,
+      "nodes": [
+        {
+          "name": "bean_ref",
+          "type": "Sprite",
+          "sprite": "bean/L20_beans.png",
+          "center": [
+            375,
+            736
+          ],
+          "rect": [
+            0,
+            0,
+            750,
+            1472
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "z": 20,
+          "placeholder": true,
+          "size": [
+            750,
+            1472
+          ]
+        }
+      ]
+    },
+    {
+      "name": "S3_upper",
+      "z": 30,
+      "nodes": [
+        {
+          "name": "base_upper",
+          "type": "Sprite",
+          "center": [
+            375,
+            736
+          ],
+          "size": [
+            750,
+            1472
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "z": 0,
+          "sprite": "bg/base_upper.png"
+        }
+      ]
+    },
+    {
+      "name": "S3_hot",
+      "z": 40,
+      "nodes": [
+        {
+          "name": "btn_back",
+          "type": "Button",
+          "center": [
+            84,
+            84
+          ],
+          "size": [
+            92,
+            100
+          ],
+          "anchor": [
+            0.5,
+            0.54
+          ],
+          "z": 34,
+          "kind": "tool",
+          "hit": {
+            "shape": "circle",
+            "d": 76,
+            "r": 38
+          }
+        },
+        {
+          "name": "btn_pause",
+          "type": "Button",
+          "center": [
+            576,
+            84
+          ],
+          "size": [
+            92,
+            100
+          ],
+          "anchor": [
+            0.5,
+            0.54
+          ],
+          "z": 34,
+          "kind": "tool",
+          "hit": {
+            "shape": "circle",
+            "d": 76,
+            "r": 38
+          }
+        },
+        {
+          "name": "btn_swap",
+          "type": "Button",
+          "center": [
+            666,
+            84
+          ],
+          "size": [
+            92,
+            100
+          ],
+          "anchor": [
+            0.5,
+            0.54
+          ],
+          "z": 34,
+          "kind": "tool",
+          "hit": {
+            "shape": "circle",
+            "d": 76,
+            "r": 38
+          }
+        }
+      ]
+    },
+    {
+      "name": "S3_keys",
+      "z": 60,
+      "nodes": [
+        {
+          "name": "key_momo",
+          "type": "Button",
+          "center": [
+            115,
+            1194
+          ],
+          "size": [
+            240,
+            250
+          ],
+          "anchor": [
+            0.5,
+            0.464
+          ],
+          "z": 56,
+          "sprite": "keys/ui_key_momo_normal@v1.png",
+          "sprite_states": [
+            "keys/ui_key_momo_normal@v1.png",
+            "keys/ui_key_momo_on@v1.png",
+            "keys/ui_key_momo_pressed@v1.png"
+          ],
+          "hit": {
+            "shape": "circle",
+            "d": 130,
+            "r": 65
+          },
+          "text": "摸摸",
+          "act": "momo"
+        },
+        {
+          "name": "key_chui",
+          "type": "Button",
+          "center": [
+            245,
+            1194
+          ],
+          "size": [
+            240,
+            250
+          ],
+          "anchor": [
+            0.5,
+            0.464
+          ],
+          "z": 56,
+          "sprite": "keys/ui_key_chui_normal@v1.png",
+          "hit": {
+            "shape": "circle",
+            "d": 130,
+            "r": 65
+          },
+          "text": "捶捶",
+          "act": "chui",
+          "sprite_states": [
+            "keys/ui_key_chui_normal@v1.png",
+            "keys/ui_key_chui_on@v1.png",
+            "keys/ui_key_chui_pressed@v1.png"
+          ]
+        },
+        {
+          "name": "key_qin",
+          "type": "Button",
+          "center": [
+            375,
+            1194
+          ],
+          "size": [
+            240,
+            250
+          ],
+          "anchor": [
+            0.5,
+            0.464
+          ],
+          "z": 56,
+          "sprite": "keys/ui_key_qin_normal@v1.png",
+          "sprite_states": [
+            "keys/ui_key_qin_normal@v1.png",
+            "keys/ui_key_qin_on@v1.png",
+            "keys/ui_key_qin_pressed@v1.png"
+          ],
+          "hit": {
+            "shape": "circle",
+            "d": 130,
+            "r": 65
+          },
+          "text": "亲亲",
+          "act": "qin"
+        },
+        {
+          "name": "key_nie",
+          "type": "Button",
+          "center": [
+            505,
+            1194
+          ],
+          "size": [
+            240,
+            250
+          ],
+          "anchor": [
+            0.5,
+            0.464
+          ],
+          "z": 56,
+          "sprite": "keys/ui_key_nie_normal@v1.png",
+          "sprite_states": [
+            "keys/ui_key_nie_normal@v1.png",
+            "keys/ui_key_nie_on@v1.png",
+            "keys/ui_key_nie_pressed@v1.png"
+          ],
+          "hit": {
+            "shape": "circle",
+            "d": 130,
+            "r": 65
+          },
+          "text": "捏捏",
+          "act": "nie"
+        },
+        {
+          "name": "key_cai",
+          "type": "Button",
+          "center": [
+            635,
+            1194
+          ],
+          "size": [
+            240,
+            250
+          ],
+          "anchor": [
+            0.5,
+            0.464
+          ],
+          "z": 56,
+          "sprite": "keys/ui_key_cai_normal@v1.png",
+          "sprite_states": [
+            "keys/ui_key_cai_normal@v1.png",
+            "keys/ui_key_cai_on@v1.png",
+            "keys/ui_key_cai_pressed@v1.png"
+          ],
+          "hit": {
+            "shape": "circle",
+            "d": 130,
+            "r": 65
+          },
+          "text": "踩踩",
+          "act": "cai"
+        }
+      ]
+    },
+    {
+      "name": "S3_text",
+      "z": 92,
+      "nodes": [
+        {
+          "name": "t_title",
+          "type": "Text",
+          "center": [
+            314,
+            96
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "z": 33,
+          "text": "群殴",
+          "fs": 70,
+          "color": "#FFF1D6",
+          "weight": 900
+        },
+        {
+          "name": "combo_lb",
+          "type": "Text",
+          "center": [
+            96,
+            304
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "z": 30,
+          "text": "连击",
+          "fs": 28,
+          "color": "#FFF1D6",
+          "weight": 800
+        },
+        {
+          "name": "t_hp",
+          "type": "Text",
+          "center": [
+            668,
+            190
+          ],
+          "text": "58%",
+          "fs": 34,
+          "color": "#FFF1D6",
+          "weight": 900
+        },
+        {
+          "name": "t_combo_val",
+          "type": "Text",
+          "center": [
+            158,
+            352
+          ],
+          "text": "× 23",
+          "fs": 84,
+          "color": "#FFE08A",
+          "weight": 900
+        },
+        {
+          "name": "t_combo_pill",
+          "type": "Text",
+          "center": [
+            210,
+            438
+          ],
+          "text": "手感火热 · 形变 +20%",
+          "fs": 22,
+          "color": "#FFF1D6",
+          "weight": 800
+        },
+        {
+          "name": "t_dmg",
+          "type": "Text",
+          "center": [
+            648,
+            486
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "z": 39,
+          "text": "",
+          "fs": 44,
+          "color": "#FFF1D6",
+          "weight": 900
+        },
+        {
+          "name": "t_pa",
+          "type": "Text",
+          "center": [
+            566,
+            322
+          ],
+          "text": "",
+          "fs": 86,
+          "color": "#FFE08A",
+          "weight": 900
+        },
+        {
+          "name": "t_progress_lb",
+          "type": "Text",
+          "center": [
+            204,
+            1073
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "z": 54,
+          "text": "本波进度",
+          "fs": 22,
+          "color": "#FFF1D6",
+          "weight": 800
+        },
+        {
+          "name": "t_phase_badge",
+          "type": "Text",
+          "center": [
+            538,
+            1074
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "z": 54,
+          "text": "三豆同屏",
+          "fs": 18,
+          "color": "#FFF1D6",
+          "weight": 800
+        },
+        {
+          "name": "t_hint",
+          "type": "Text",
+          "center": [
+            375,
+            1326
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "z": 40,
+          "text": "点按五键 · 三豆同屏群伤",
+          "fs": 20,
+          "color": "#FFF1D6",
+          "weight": 700
+        },
+        {
+          "name": "t_status",
+          "type": "Text",
+          "center": [
+            375,
+            1378
+          ],
+          "text": "当前：亲亲 · 牙咬 ｜ 本局 00:42",
+          "fs": 20,
+          "color": "#FFF1D6",
+          "weight": 700,
+          "z": 40
+        },
+        {
+          "name": "pill_combo2",
+          "type": "Text",
+          "center": [
+            210,
+            476
+          ],
+          "text": "群伤 ×3",
+          "fs": 22,
+          "color": "#2A1307",
+          "weight": 800,
+          "z": 92
+        }
+      ]
+    }
+  ]
+}

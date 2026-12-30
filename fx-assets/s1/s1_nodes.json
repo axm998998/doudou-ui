@@ -1,0 +1,1482 @@
+{
+  "version": "v3.1-D9-clean-stack",
+  "source": "D9 真源 s1_split/s1_layers.json (32 步叠放 / 19 文字槽) + s1_slices.json (12 placeholder / 11 button)",
+  "basis": {
+    "canvas": [
+      750,
+      1472
+    ],
+    "origin": "top-left",
+    "unit": "1x px"
+  },
+  "adapt": {
+    "policy": "SHOW_ALL",
+    "k": 0.52,
+    "offset": "屏上 x = 基准 x * 0.52；y = 39.28 + 基准 y * 0.52（390x844）",
+    "bgFit": "k",
+    "bg_rule": "整屏无字底图与分层节点同为 750x1472 坐标系、按 k 一次缩放；禁 cover 二次缩放（D9）"
+  },
+  "assetRoot": "fx-assets/s1/",
+  "entryFormula": {
+    "x": "78 + 118*i, i=0..5",
+    "y": 886,
+    "derivation": "真源 build_v31_screens.py s1()；主线色块量测 77+118*i 差 1px 抗锯齿",
+    "gap": 30,
+    "capDiameter": 88
+  },
+  "states": [
+    "normal",
+    "press",
+    "select",
+    "disable"
+  ],
+  "layers": [
+    {
+      "name": "L00_stage_clean",
+      "z": 0,
+      "seq": 1,
+      "nodes": [
+        {
+          "name": "ref",
+          "type": "Sprite",
+          "center": [
+            375,
+            736
+          ],
+          "size": [
+            750,
+            1472
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "sprite": "ref/stage_clean.png"
+        }
+      ]
+    },
+    {
+      "name": "S1_03",
+      "z": 38,
+      "seq": 3,
+      "nodes": [
+        {
+          "name": "s1_btn_settings",
+          "type": "Sprite",
+          "center": [
+            698,
+            82
+          ],
+          "size": [
+            92,
+            100
+          ],
+          "anchor": [
+            0.5,
+            0.54
+          ],
+          "sprite": "btns/ui_widget_tool76_normal@v1.png",
+          "sprite_states": {
+            "normal": "btns/ui_widget_tool76_normal@v1.png",
+            "press": "btns/ui_widget_tool76_press@v1.png",
+            "select": "btns/ui_widget_tool76_select@v1.png",
+            "disable": "btns/ui_widget_tool76_disable@v1.png"
+          },
+          "kind": "tool"
+        }
+      ]
+    },
+    {
+      "name": "S1_05",
+      "z": 42,
+      "seq": 5,
+      "nodes": [
+        {
+          "name": "s1_stage_card",
+          "type": "Sprite",
+          "center": [
+            375.0,
+            428.5
+          ],
+          "size": [
+            696,
+            487
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "sprite": "placeholders/s1_stage_card@v1.png"
+        }
+      ]
+    },
+    {
+      "name": "S1_06",
+      "z": 42,
+      "seq": 6,
+      "nodes": [
+        {
+          "name": "stage_light_ellipse",
+          "type": "Sprite",
+          "center": [
+            390.0,
+            398.0
+          ],
+          "size": [
+            456,
+            310
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "sprite": "placeholders/stage_light_ellipse@v1.png"
+        }
+      ]
+    },
+    {
+      "name": "S1_07",
+      "z": 42,
+      "seq": 7,
+      "nodes": [
+        {
+          "name": "L42_stage_p004",
+          "type": "Sprite",
+          "center": [
+            330.0,
+            440.0
+          ],
+          "size": [
+            408,
+            404
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "sprite": "layers/L42_stage_p004.png"
+        }
+      ]
+    },
+    {
+      "name": "S1_08",
+      "z": 42,
+      "seq": 8,
+      "nodes": [
+        {
+          "name": "stage_podium",
+          "type": "Sprite",
+          "center": [
+            326.0,
+            593.0
+          ],
+          "size": [
+            500,
+            114
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "sprite": "placeholders/stage_podium@v1.png"
+        }
+      ]
+    },
+    {
+      "name": "S1_09",
+      "z": 42,
+      "seq": 9,
+      "nodes": [
+        {
+          "name": "stage_podium_dash_ellipse",
+          "type": "Sprite",
+          "center": [
+            326.0,
+            591.0
+          ],
+          "size": [
+            444,
+            82
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "sprite": "placeholders/stage_podium_dash_ellipse@v1.png"
+        }
+      ]
+    },
+    {
+      "name": "S1_10",
+      "z": 42,
+      "seq": 10,
+      "nodes": [
+        {
+          "name": "s1_bean_spot",
+          "type": "Sprite",
+          "center": [
+            312.0,
+            433.0
+          ],
+          "size": [
+            258,
+            434
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "sprite": "hall/bean_01@2x.png"
+        }
+      ]
+    },
+    {
+      "name": "S1_11",
+      "z": 42,
+      "seq": 11,
+      "nodes": [
+        {
+          "name": "L42_stage_paw",
+          "type": "Sprite",
+          "center": [
+            467.5,
+            308.0
+          ],
+          "size": [
+            113,
+            100
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "sprite": "layers/L42_stage_paw.png"
+        }
+      ]
+    },
+    {
+      "name": "S1_12",
+      "z": 42,
+      "seq": 12,
+      "nodes": [
+        {
+          "name": "stage_pa_text",
+          "type": "Sprite",
+          "center": [
+            441.0,
+            244.5
+          ],
+          "size": [
+            82,
+            67
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "sprite": "placeholders/stage_pa_text@v1.png"
+        }
+      ]
+    },
+    {
+      "name": "S1_13",
+      "z": 42,
+      "seq": 13,
+      "nodes": [
+        {
+          "name": "L42_stage_tags",
+          "type": "Sprite",
+          "center": [
+            630.0,
+            361.0
+          ],
+          "size": [
+            150,
+            198
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "sprite": "layers/L42_stage_tags.png"
+        }
+      ]
+    },
+    {
+      "name": "S1_14",
+      "z": 42,
+      "seq": 14,
+      "nodes": [
+        {
+          "name": "s1_btn_swap",
+          "type": "Sprite",
+          "center": [
+            630,
+            570
+          ],
+          "size": [
+            80,
+            86
+          ],
+          "anchor": [
+            0.5,
+            0.5349
+          ],
+          "sprite": "btns/ui_widget_inline64_teal_normal@v1.png",
+          "sprite_states": {
+            "normal": "btns/ui_widget_inline64_teal_normal@v1.png",
+            "press": "btns/ui_widget_inline64_teal_press@v1.png",
+            "disable": "btns/ui_widget_inline64_teal_disable@v1.png"
+          },
+          "hit": {
+            "shape": "circle",
+            "d": 88
+          }
+        }
+      ]
+    },
+    {
+      "name": "S1_15",
+      "z": 42,
+      "seq": 15,
+      "nodes": [
+        {
+          "name": "stage_dots",
+          "type": "Sprite",
+          "center": [
+            336.5,
+            636.5
+          ],
+          "size": [
+            141,
+            21
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "sprite": "placeholders/stage_dots@v1.png"
+        }
+      ]
+    },
+    {
+      "name": "S1_16",
+      "z": 43,
+      "seq": 16,
+      "nodes": [
+        {
+          "name": "stage_decor",
+          "type": "Sprite",
+          "center": [
+            385.0,
+            317.0
+          ],
+          "size": [
+            660,
+            230
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "sprite": "placeholders/stage_decor@v1.png"
+        }
+      ]
+    },
+    {
+      "name": "S1_17",
+      "z": 45,
+      "seq": 17,
+      "nodes": [
+        {
+          "name": "goal_card_bg",
+          "type": "Sprite",
+          "center": [
+            375.0,
+            1185.0
+          ],
+          "size": [
+            690,
+            162
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "sprite": "placeholders/goal_card_bg@v1.png"
+        }
+      ]
+    },
+    {
+      "name": "S1_18",
+      "z": 46,
+      "seq": 18,
+      "nodes": [
+        {
+          "name": "entry_0_coral",
+          "center": [
+            78,
+            886
+          ],
+          "size": [
+            104,
+            112
+          ],
+          "anchor": [
+            0.5,
+            0.5357
+          ],
+          "sprite": "slices/s1_entry_0_book_coral_normal@v1.png",
+          "sprite_states": {
+            "normal": "slices/s1_entry_0_book_coral_normal@v1.png",
+            "press": "slices/s1_entry_0_book_coral_press@v1.png",
+            "select": "slices/s1_entry_0_book_coral_select@v1.png",
+            "disable": "slices/s1_entry_0_book_coral_disable@v1.png"
+          },
+          "icon": "icons/icon_ui_book_128@v1.png",
+          "icon_size": 42,
+          "icon_tint": "#FFF1D6",
+          "label": {
+            "text": "豆藏",
+            "center": [
+              78,
+              952
+            ],
+            "fs": 20,
+            "color": "#FFF1D6",
+            "weight": 700
+          },
+          "hit": {
+            "shape": "circle",
+            "d": 88
+          },
+          "kind": "round",
+          "z": 46,
+          "semantic": "豆藏 / coral / book"
+        }
+      ]
+    },
+    {
+      "name": "S1_19",
+      "z": 46,
+      "seq": 19,
+      "nodes": [
+        {
+          "name": "entry_1_amber",
+          "center": [
+            196,
+            886
+          ],
+          "size": [
+            104,
+            112
+          ],
+          "anchor": [
+            0.5,
+            0.5357
+          ],
+          "sprite": "slices/s1_entry_1_cards_amber_normal@v1.png",
+          "sprite_states": {
+            "normal": "slices/s1_entry_1_cards_amber_normal@v1.png",
+            "press": "slices/s1_entry_1_cards_amber_press@v1.png",
+            "select": "slices/s1_entry_1_cards_amber_select@v1.png",
+            "disable": "slices/s1_entry_1_cards_amber_disable@v1.png"
+          },
+          "icon": "icons/icon_ui_cards_128@v1.png",
+          "icon_size": 42,
+          "icon_tint": "#FFF1D6",
+          "label": {
+            "text": "贴纸册",
+            "center": [
+              196,
+              952
+            ],
+            "fs": 20,
+            "color": "#FFF1D6",
+            "weight": 700
+          },
+          "hit": {
+            "shape": "circle",
+            "d": 88
+          },
+          "kind": "round",
+          "z": 46,
+          "semantic": "贴纸册 / amber / cards"
+        }
+      ]
+    },
+    {
+      "name": "S1_20",
+      "z": 46,
+      "seq": 20,
+      "nodes": [
+        {
+          "name": "entry_2_jade",
+          "center": [
+            314,
+            886
+          ],
+          "size": [
+            104,
+            112
+          ],
+          "anchor": [
+            0.5,
+            0.5357
+          ],
+          "sprite": "slices/s1_entry_2_sliders_jade_normal@v1.png",
+          "sprite_states": {
+            "normal": "slices/s1_entry_2_sliders_jade_normal@v1.png",
+            "press": "slices/s1_entry_2_sliders_jade_press@v1.png",
+            "select": "slices/s1_entry_2_sliders_jade_select@v1.png",
+            "disable": "slices/s1_entry_2_sliders_jade_disable@v1.png"
+          },
+          "icon": "icons/icon_ui_sliders_128@v1.png",
+          "icon_size": 42,
+          "icon_tint": "#FFF1D6",
+          "label": {
+            "text": "工坊",
+            "center": [
+              314,
+              952
+            ],
+            "fs": 20,
+            "color": "#FFF1D6",
+            "weight": 700
+          },
+          "hit": {
+            "shape": "circle",
+            "d": 88
+          },
+          "kind": "round",
+          "z": 46,
+          "semantic": "工坊 / jade / sliders"
+        }
+      ]
+    },
+    {
+      "name": "S1_21",
+      "z": 46,
+      "seq": 21,
+      "nodes": [
+        {
+          "name": "entry_3_violet",
+          "center": [
+            432,
+            886
+          ],
+          "size": [
+            104,
+            112
+          ],
+          "anchor": [
+            0.5,
+            0.5357
+          ],
+          "sprite": "slices/s1_entry_3_crown_violet_normal@v1.png",
+          "sprite_states": {
+            "normal": "slices/s1_entry_3_crown_violet_normal@v1.png",
+            "press": "slices/s1_entry_3_crown_violet_press@v1.png",
+            "select": "slices/s1_entry_3_crown_violet_select@v1.png",
+            "disable": "slices/s1_entry_3_crown_violet_disable@v1.png"
+          },
+          "icon": "icons/icon_ui_crown_128@v1.png",
+          "icon_size": 42,
+          "icon_tint": "#FFF1D6",
+          "label": {
+            "text": "榜单",
+            "center": [
+              432,
+              952
+            ],
+            "fs": 20,
+            "color": "#FFF1D6",
+            "weight": 700
+          },
+          "hit": {
+            "shape": "circle",
+            "d": 88
+          },
+          "kind": "round",
+          "z": 46,
+          "semantic": "榜单 / violet / crown"
+        }
+      ]
+    },
+    {
+      "name": "S1_22",
+      "z": 46,
+      "seq": 22,
+      "nodes": [
+        {
+          "name": "entry_4_berry",
+          "center": [
+            550,
+            886
+          ],
+          "size": [
+            104,
+            112
+          ],
+          "anchor": [
+            0.5,
+            0.5357
+          ],
+          "sprite": "slices/s1_entry_4_gift_berry_normal@v1.png",
+          "sprite_states": {
+            "normal": "slices/s1_entry_4_gift_berry_normal@v1.png",
+            "press": "slices/s1_entry_4_gift_berry_press@v1.png",
+            "select": "slices/s1_entry_4_gift_berry_select@v1.png",
+            "disable": "slices/s1_entry_4_gift_berry_disable@v1.png"
+          },
+          "icon": "icons/icon_ui_gift_128@v1.png",
+          "icon_size": 42,
+          "icon_tint": "#FFF1D6",
+          "label": {
+            "text": "礼包",
+            "center": [
+              550,
+              952
+            ],
+            "fs": 20,
+            "color": "#FFF1D6",
+            "weight": 700
+          },
+          "hit": {
+            "shape": "circle",
+            "d": 88
+          },
+          "kind": "round",
+          "z": 46,
+          "semantic": "礼包 / berry / gift"
+        }
+      ]
+    },
+    {
+      "name": "S1_23",
+      "z": 46,
+      "seq": 23,
+      "nodes": [
+        {
+          "name": "entry_5_blue",
+          "center": [
+            668,
+            886
+          ],
+          "size": [
+            104,
+            112
+          ],
+          "anchor": [
+            0.5,
+            0.5357
+          ],
+          "sprite": "slices/s1_entry_5_gear_blue_normal@v1.png",
+          "sprite_states": {
+            "normal": "slices/s1_entry_5_gear_blue_normal@v1.png",
+            "press": "slices/s1_entry_5_gear_blue_press@v1.png",
+            "select": "slices/s1_entry_5_gear_blue_select@v1.png",
+            "disable": "slices/s1_entry_5_gear_blue_disable@v1.png"
+          },
+          "icon": "icons/icon_ui_gear_128@v1.png",
+          "icon_size": 42,
+          "icon_tint": "#FFF1D6",
+          "label": {
+            "text": "设置",
+            "center": [
+              668,
+              952
+            ],
+            "fs": 20,
+            "color": "#FFF1D6",
+            "weight": 700
+          },
+          "hit": {
+            "shape": "circle",
+            "d": 88
+          },
+          "kind": "round",
+          "z": 46,
+          "semantic": "设置 / blue / gear"
+        }
+      ]
+    },
+    {
+      "name": "L46_progress_track",
+      "z": 46,
+      "seq": 24,
+      "nodes": [
+        {
+          "name": "progress_slot",
+          "type": "Sprite",
+          "center": [
+            375.0,
+            736.0
+          ],
+          "size": [
+            750,
+            1472
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "sprite": "layers/L055_progress_slot.png"
+        }
+      ]
+    },
+    {
+      "name": "L46_progress_fill",
+      "z": 46,
+      "seq": 25,
+      "nodes": [
+        {
+          "name": "progress_fill",
+          "type": "Sprite",
+          "center": [
+            375.0,
+            736.0
+          ],
+          "size": [
+            750,
+            1472
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "sprite": "layers/L056_progress_fill.png",
+          "progress": {
+            "origin": [
+              53,
+              1091
+            ],
+            "totalW": 644,
+            "h": 26
+          }
+        }
+      ]
+    },
+    {
+      "name": "S1_27",
+      "z": 48,
+      "seq": 27,
+      "nodes": [
+        {
+          "name": "goal_badge",
+          "type": "Sprite",
+          "center": [
+            100.0,
+            1184.0
+          ],
+          "size": [
+            76,
+            80
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "sprite": "placeholders/goal_badge@v1.png"
+        }
+      ]
+    },
+    {
+      "name": "S1_28",
+      "z": 50,
+      "seq": 28,
+      "nodes": [
+        {
+          "name": "progress_knob",
+          "type": "Sprite",
+          "center": [
+            375,
+            736
+          ],
+          "size": [
+            750,
+            1472
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "sprite": "layers/L057_progress_knob.png"
+        }
+      ]
+    },
+    {
+      "name": "S1_29",
+      "z": 52,
+      "seq": 29,
+      "nodes": [
+        {
+          "name": "btn_finish",
+          "type": "Sprite",
+          "center": [
+            598,
+            1186
+          ],
+          "size": [
+            184,
+            88
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "sprite": "btns/ui_btn64_jelly_coral_normal@v1.png",
+          "sprite_states": {
+            "normal": "btns/ui_btn64_jelly_coral_normal@v1.png",
+            "press": "btns/ui_btn64_jelly_coral_press@v1.png",
+            "select": "btns/ui_btn64_jelly_coral_select@v1.png",
+            "disable": "btns/ui_btn64_jelly_coral_disable@v1.png"
+          },
+          "hit": {
+            "shape": "rect",
+            "w": 168,
+            "h": 88
+          }
+        }
+      ]
+    },
+    {
+      "name": "S1_30",
+      "z": 58,
+      "seq": 30,
+      "nodes": [
+        {
+          "name": "btn_duel",
+          "type": "Sprite",
+          "center": [
+            196,
+            734
+          ],
+          "size": [
+            316,
+            132
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "sprite": "btns/ui_common_btn_jelly_coral_normal@v1.png",
+          "sprite_states": {
+            "normal": "btns/ui_common_btn_jelly_coral_normal@v1.png",
+            "press": "btns/ui_common_btn_jelly_coral_press@v1.png",
+            "select": "btns/ui_common_btn_jelly_coral_select@v1.png",
+            "disable": "btns/ui_common_btn_jelly_coral_disable@v1.png"
+          },
+          "hit": {
+            "shape": "rect",
+            "w": 300,
+            "h": 116
+          }
+        }
+      ]
+    },
+    {
+      "name": "S1_31",
+      "z": 58,
+      "seq": 31,
+      "nodes": [
+        {
+          "name": "btn_group",
+          "type": "Sprite",
+          "center": [
+            554,
+            734
+          ],
+          "size": [
+            316,
+            132
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "sprite": "btns/ui_btn104_jelly_gold_normal@v1.png",
+          "sprite_states": {
+            "normal": "btns/ui_btn104_jelly_gold_normal@v1.png",
+            "press": "btns/ui_btn104_jelly_gold_press@v1.png",
+            "select": "btns/ui_btn104_jelly_gold_select@v1.png",
+            "disable": "btns/ui_btn104_jelly_gold_disable@v1.png"
+          },
+          "hit": {
+            "shape": "rect",
+            "w": 300,
+            "h": 116
+          }
+        }
+      ]
+    },
+    {
+      "name": "S1_32",
+      "z": 90,
+      "seq": 32,
+      "nodes": [
+        {
+          "name": "vignette",
+          "type": "Sprite",
+          "center": [
+            375.0,
+            736.0
+          ],
+          "size": [
+            750,
+            1472
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "sprite": "placeholders/vignette@v1.png"
+        }
+      ]
+    },
+    {
+      "name": "S1_33_btnlabels",
+      "z": 60,
+      "seq": 33,
+      "nodes": [
+        {
+          "name": "t_label_s1_btn_swap",
+          "type": "Text",
+          "center": [
+            630,
+            624
+          ],
+          "text": "换一只",
+          "fs": 19,
+          "color": "#FFF1D6",
+          "weight": 700
+        },
+        {
+          "name": "t_label_btn_duel",
+          "type": "Text",
+          "center": [
+            196,
+            728
+          ],
+          "text": "单挑",
+          "fs": 46,
+          "color": "#FFF1D6",
+          "weight": 900
+        },
+        {
+          "name": "t_label_btn_group",
+          "type": "Text",
+          "center": [
+            554,
+            728
+          ],
+          "text": "群殴",
+          "fs": 46,
+          "color": "#FFF1D6",
+          "weight": 900
+        },
+        {
+          "name": "t_label_btn_finish",
+          "type": "Text",
+          "center": [
+            598,
+            1182
+          ],
+          "text": "去完成",
+          "fs": 27,
+          "color": "#FFF1D6",
+          "weight": 900
+        }
+      ]
+    },
+    {
+      "name": "S1_34_livetext",
+      "z": 92,
+      "seq": 34,
+      "nodes": [
+        {
+          "name": "t_sticker",
+          "type": "Text",
+          "center": [
+            554,
+            82
+          ],
+          "text": "★ 贴纸 128",
+          "fs": 21,
+          "color": "#FFF1D6",
+          "weight": 800,
+          "live": true,
+          "group": "topbar"
+        },
+        {
+          "name": "chip_today_tag",
+          "type": "Text",
+          "center": [
+            630,
+            294
+          ],
+          "text": "今日主打",
+          "fs": 22,
+          "color": "#FFF1D6",
+          "weight": 800,
+          "live": true,
+          "group": "stage"
+        },
+        {
+          "name": "t_bean_name",
+          "type": "Text",
+          "center": [
+            630,
+            362
+          ],
+          "text": "豆 016",
+          "fs": 54,
+          "color": "#FFF1D6",
+          "weight": 900,
+          "live": true,
+          "group": "stage"
+        },
+        {
+          "name": "chip_trait_tag",
+          "type": "Text",
+          "center": [
+            630,
+            428
+          ],
+          "text": "嘴硬王者",
+          "fs": 23,
+          "color": "#2A1307",
+          "weight": 800,
+          "live": true,
+          "group": "stage"
+        },
+        {
+          "name": "t_stage_stars",
+          "type": "Text",
+          "center": [
+            630,
+            484
+          ],
+          "text": "★★★★☆",
+          "fs": 28,
+          "color": "#FFE08A",
+          "weight": 900,
+          "live": true,
+          "group": "stage"
+        },
+        {
+          "name": "t_duel_sub",
+          "type": "Text",
+          "center": [
+            196,
+            806
+          ],
+          "text": "1 v 1 · 练手感",
+          "fs": 19,
+          "color": "#FFF1D6",
+          "weight": 700,
+          "live": true,
+          "group": "modes"
+        },
+        {
+          "name": "t_group_sub",
+          "type": "Text",
+          "center": [
+            554,
+            806
+          ],
+          "text": "1 打 多 · 冲榜单",
+          "fs": 19,
+          "color": "#FFF1D6",
+          "weight": 700,
+          "live": true,
+          "group": "modes"
+        },
+        {
+          "name": "entry_label_0",
+          "type": "Text",
+          "center": [
+            78,
+            952
+          ],
+          "text": "豆藏",
+          "fs": 20,
+          "color": "#FFF1D6",
+          "weight": 800,
+          "live": true,
+          "group": "entries"
+        },
+        {
+          "name": "entry_label_1",
+          "type": "Text",
+          "center": [
+            196,
+            952
+          ],
+          "text": "贴纸册",
+          "fs": 20,
+          "color": "#FFF1D6",
+          "weight": 800,
+          "live": true,
+          "group": "entries"
+        },
+        {
+          "name": "entry_label_2",
+          "type": "Text",
+          "center": [
+            314,
+            952
+          ],
+          "text": "工坊",
+          "fs": 20,
+          "color": "#FFF1D6",
+          "weight": 800,
+          "live": true,
+          "group": "entries"
+        },
+        {
+          "name": "entry_label_3",
+          "type": "Text",
+          "center": [
+            432,
+            952
+          ],
+          "text": "榜单",
+          "fs": 20,
+          "color": "#FFF1D6",
+          "weight": 800,
+          "live": true,
+          "group": "entries"
+        },
+        {
+          "name": "entry_label_4",
+          "type": "Text",
+          "center": [
+            550,
+            952
+          ],
+          "text": "礼包",
+          "fs": 20,
+          "color": "#FFF1D6",
+          "weight": 800,
+          "live": true,
+          "group": "entries"
+        },
+        {
+          "name": "entry_label_5",
+          "type": "Text",
+          "center": [
+            668,
+            952
+          ],
+          "text": "设置",
+          "fs": 20,
+          "color": "#FFF1D6",
+          "weight": 800,
+          "live": true,
+          "group": "entries"
+        },
+        {
+          "name": "t_hits_label",
+          "type": "Text",
+          "center": [
+            143,
+            1022
+          ],
+          "text": "已挨打 128 下",
+          "fs": 23,
+          "color": "#FFF1D6",
+          "weight": 800,
+          "live": true,
+          "group": "progress"
+        },
+        {
+          "name": "t_hits_value",
+          "type": "Text",
+          "center": [
+            647,
+            1022
+          ],
+          "text": "37 / 165",
+          "fs": 20,
+          "color": "#FFF1D6",
+          "weight": 700,
+          "live": true,
+          "group": "progress"
+        },
+        {
+          "name": "t_goal_title",
+          "type": "Text",
+          "center": [
+            230,
+            1154
+          ],
+          "text": "今日目标",
+          "fs": 30,
+          "color": "#2A1307",
+          "weight": 900,
+          "live": true,
+          "group": "goal"
+        },
+        {
+          "name": "t_goal_sub",
+          "type": "Text",
+          "center": [
+            300,
+            1204
+          ],
+          "text": "再打 20 下 · 领 贴纸「验」× 1",
+          "fs": 21,
+          "color": "#6B4526",
+          "weight": 700,
+          "live": true,
+          "group": "goal"
+        },
+        {
+          "name": "t_footer_1",
+          "type": "Text",
+          "center": [
+            375,
+            1322
+          ],
+          "text": "五键五色 · 打哪都算数",
+          "fs": 22,
+          "color": "#FFF1D6",
+          "weight": 800,
+          "live": true,
+          "group": "footer"
+        },
+        {
+          "name": "t_footer_2",
+          "type": "Text",
+          "center": [
+            375,
+            1360
+          ],
+          "text": "《别打豆豆》v1.0 · 暖灯夜市 · 游客进度存本机",
+          "fs": 17,
+          "color": "#FFF1D6",
+          "weight": 600,
+          "live": true,
+          "group": "footer"
+        }
+      ]
+    }
+  ],
+  "notes": "主线亲自接入 D9 真源：无字底图 stage_clean.png 取代 ref/S1_大厅.png（烘死整屏稿）；in_stage_clean=true 的 6 层不重复叠；32 步顺序即渲染层序；19 个 Text 槽为实时数据驱动入口。",
+  "stack_order": [
+    {
+      "seq": 1,
+      "kind": "layer",
+      "name": "L00_bg",
+      "z": 0
+    },
+    {
+      "seq": 2,
+      "kind": "layer",
+      "name": "L38_sticker_chip",
+      "z": 38
+    },
+    {
+      "seq": 3,
+      "kind": "button",
+      "name": "s1_btn_settings",
+      "z": 38
+    },
+    {
+      "seq": 4,
+      "kind": "layer",
+      "name": "L40_logo",
+      "z": 40
+    },
+    {
+      "seq": 5,
+      "kind": "placeholder",
+      "name": "s1_stage_card",
+      "z": 42
+    },
+    {
+      "seq": 6,
+      "kind": "placeholder",
+      "name": "stage_light_ellipse",
+      "z": 42
+    },
+    {
+      "seq": 7,
+      "kind": "layer",
+      "name": "L42_stage_p004",
+      "z": 42
+    },
+    {
+      "seq": 8,
+      "kind": "placeholder",
+      "name": "stage_podium",
+      "z": 42
+    },
+    {
+      "seq": 9,
+      "kind": "placeholder",
+      "name": "stage_podium_dash_ellipse",
+      "z": 42
+    },
+    {
+      "seq": 10,
+      "kind": "placeholder",
+      "name": "s1_bean_spot",
+      "z": 42
+    },
+    {
+      "seq": 11,
+      "kind": "layer",
+      "name": "L42_stage_paw",
+      "z": 42
+    },
+    {
+      "seq": 12,
+      "kind": "placeholder",
+      "name": "stage_pa_text",
+      "z": 42
+    },
+    {
+      "seq": 13,
+      "kind": "layer",
+      "name": "L42_stage_tags",
+      "z": 42
+    },
+    {
+      "seq": 14,
+      "kind": "button",
+      "name": "s1_btn_swap",
+      "z": 42
+    },
+    {
+      "seq": 15,
+      "kind": "placeholder",
+      "name": "stage_dots",
+      "z": 42
+    },
+    {
+      "seq": 16,
+      "kind": "placeholder",
+      "name": "stage_decor",
+      "z": 43
+    },
+    {
+      "seq": 17,
+      "kind": "placeholder",
+      "name": "goal_card_bg",
+      "z": 45
+    },
+    {
+      "seq": 18,
+      "kind": "entry",
+      "name": "s1_entry_0_book",
+      "z": 46
+    },
+    {
+      "seq": 19,
+      "kind": "entry",
+      "name": "s1_entry_1_cards",
+      "z": 46
+    },
+    {
+      "seq": 20,
+      "kind": "entry",
+      "name": "s1_entry_2_sliders",
+      "z": 46
+    },
+    {
+      "seq": 21,
+      "kind": "entry",
+      "name": "s1_entry_3_crown",
+      "z": 46
+    },
+    {
+      "seq": 22,
+      "kind": "entry",
+      "name": "s1_entry_4_gift",
+      "z": 46
+    },
+    {
+      "seq": 23,
+      "kind": "entry",
+      "name": "s1_entry_5_gear",
+      "z": 46
+    },
+    {
+      "seq": 24,
+      "kind": "layer",
+      "name": "L46_progress_track",
+      "z": 46
+    },
+    {
+      "seq": 25,
+      "kind": "layer",
+      "name": "L46_progress_fill",
+      "z": 46
+    },
+    {
+      "seq": 26,
+      "kind": "layer",
+      "name": "L47_progress_notches",
+      "z": 47
+    },
+    {
+      "seq": 27,
+      "kind": "placeholder",
+      "name": "goal_badge",
+      "z": 48
+    },
+    {
+      "seq": 28,
+      "kind": "placeholder",
+      "name": "progress_knob",
+      "z": 50
+    },
+    {
+      "seq": 29,
+      "kind": "button",
+      "name": "btn_finish",
+      "z": 52
+    },
+    {
+      "seq": 30,
+      "kind": "button",
+      "name": "btn_duel",
+      "z": 58
+    },
+    {
+      "seq": 31,
+      "kind": "button",
+      "name": "btn_group",
+      "z": 58
+    },
+    {
+      "seq": 32,
+      "kind": "placeholder",
+      "name": "vignette",
+      "z": 90
+    }
+  ],
+  "live_text_slots": [
+    "t_sticker",
+    "chip_today_tag",
+    "t_bean_name",
+    "chip_trait_tag",
+    "t_stage_stars",
+    "t_hits_label",
+    "t_hits_value",
+    "t_duel_sub",
+    "t_group_sub",
+    "t_goal_title",
+    "t_goal_sub",
+    "t_footer_1",
+    "t_footer_2",
+    "entry_label_0",
+    "entry_label_1",
+    "entry_label_2",
+    "entry_label_3",
+    "entry_label_4",
+    "entry_label_5"
+  ]
+}

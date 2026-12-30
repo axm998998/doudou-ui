@@ -1,0 +1,952 @@
+{
+ "version": "skeleton-1227",
+ "source": "tools/gen-skeleton-screens.mjs ← h5-layout.json states/elements（start 子树）",
+ "screen": "S8_开屏登录",
+ "skeleton": true,
+ "note": "骨架清单：文字/面板/热区按 H5 真源对位；素材图未到，sprite 缺省不上图；上线前须换实素材并复跑 check-ui。",
+ "basis": {
+  "canvas": [
+   750,
+   1472
+  ],
+  "from": [
+   390,
+   844
+  ],
+  "scale": 1.9230769230769231
+ },
+ "adapt": {
+  "mainline_design": [
+   390,
+   844
+  ],
+  "policy": "SHOW_ALL（fitWidth+fitHeight）",
+  "k": 0.52,
+  "to_cocos": "localX=(x-375)*k ; localY=(736-y)*k（整棵 UI 子树 scale=k 一次，子节点仍用 750 基准坐标）",
+  "safe_area": "顶栏带 y∈[0,150] 挂顶部 Widget；44 逻辑 px 热区 = 85 设计 px（已对 Button 扩边）"
+ },
+ "assetRoot": "fx-assets/s8/",
+ "layers": [
+  {
+   "name": "L0_base",
+   "z": 0,
+   "nodes": [
+    {
+     "name": "bg",
+     "type": "Panel",
+     "center": [
+      375,
+      736
+     ],
+     "size": [
+      750,
+      1472
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 0,
+     "fill": "#F5EFE3FF"
+    }
+   ]
+  },
+  {
+   "name": "L1_panel",
+   "z": 30,
+   "nodes": [
+    {
+     "name": "start",
+     "type": "Panel",
+     "center": [
+      375,
+      736
+     ],
+     "size": [
+      750,
+      1472
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 30,
+     "radius": 0,
+     "fill": "#F5E9D0FF",
+     "img": true
+    },
+    {
+     "name": "hallPlayer",
+     "type": "Panel",
+     "center": [
+      375,
+      75
+     ],
+     "size": [
+      704,
+      112
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 30,
+     "radius": 27,
+     "fill": "#FBF3E0FF"
+    },
+    {
+     "name": "hpAva",
+     "type": "Panel",
+     "center": [
+      83,
+      75
+     ],
+     "size": [
+      73,
+      73
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 30,
+     "radius": 96,
+     "fill": "#9C1E0EFF"
+    },
+    {
+     "name": "chSeal_bg",
+     "type": "Panel",
+     "center": [
+      114,
+      226
+     ],
+     "size": [
+      129,
+      91
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 30,
+     "fill": "#9C1E0EFF",
+     "radius": 17
+    },
+    {
+     "name": "chSeal_2_bg",
+     "type": "Panel",
+     "center": [
+      113,
+      380
+     ],
+     "size": [
+      128,
+      90
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 30,
+     "fill": "#9C1E0EFF",
+     "radius": 17
+    },
+    {
+     "name": "chSeal_3_bg",
+     "type": "Panel",
+     "center": [
+      113,
+      550
+     ],
+     "size": [
+      128,
+      90
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 30,
+     "fill": "#9C1E0EFF",
+     "radius": 17
+    },
+    {
+     "name": "tag_bg",
+     "type": "Panel",
+     "center": [
+      223,
+      1042
+     ],
+     "size": [
+      58,
+      28
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 30,
+     "fill": "#9C1E0EFF",
+     "radius": 12
+    },
+    {
+     "name": "tag_2_bg",
+     "type": "Panel",
+     "center": [
+      236,
+      1138
+     ],
+     "size": [
+      58,
+      28
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 30,
+     "fill": "#9C1E0EFF",
+     "radius": 12
+    }
+   ]
+  },
+  {
+   "name": "L2_hot",
+   "z": 40,
+   "nodes": [
+    {
+     "name": "cardDuel",
+     "type": "Button",
+     "center": [
+      375,
+      220
+     ],
+     "size": [
+      707,
+      163
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 40,
+     "hit": {
+      "shape": "rect",
+      "w": 707,
+      "h": 163
+     },
+     "fill": "#FBF3E0FF"
+    },
+    {
+     "name": "cardBrawl",
+     "type": "Button",
+     "center": [
+      375,
+      384
+     ],
+     "size": [
+      706,
+      159
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 40,
+     "hit": {
+      "shape": "rect",
+      "w": 706,
+      "h": 159
+     },
+     "fill": "#FBF3E0FF"
+    },
+    {
+     "name": "cardStage",
+     "type": "Button",
+     "center": [
+      375,
+      547
+     ],
+     "size": [
+      706,
+      157
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 40,
+     "hit": {
+      "shape": "rect",
+      "w": 706,
+      "h": 157
+     },
+     "fill": "#FBF3E0FF"
+    },
+    {
+     "name": "btnHow",
+     "type": "Button",
+     "center": [
+      169,
+      931
+     ],
+     "size": [
+      292,
+      85
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 40,
+     "hit": {
+      "shape": "rect",
+      "w": 292,
+      "h": 85
+     }
+    },
+    {
+     "name": "btnMyArt",
+     "type": "Button",
+     "center": [
+      492,
+      931
+     ],
+     "size": [
+      292,
+      85
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 40,
+     "hit": {
+      "shape": "rect",
+      "w": 292,
+      "h": 85
+     }
+    },
+    {
+     "name": "adB1",
+     "type": "Button",
+     "center": [
+      321,
+      1040
+     ],
+     "size": [
+      339,
+      85
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 40,
+     "hit": {
+      "shape": "rect",
+      "w": 339,
+      "h": 85
+     },
+     "text": "预约快画 · 3 次",
+     "fill": "#FBF3E0FF"
+    },
+    {
+     "name": "adB3",
+     "type": "Button",
+     "center": [
+      321,
+      1137
+     ],
+     "size": [
+      313,
+      85
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 40,
+     "hit": {
+      "shape": "rect",
+      "w": 313,
+      "h": 85
+     },
+     "text": "香火券 · 5 次",
+     "fill": "#FBF3E0FF"
+    }
+   ]
+  },
+  {
+   "name": "L3_text",
+   "z": 42,
+   "nodes": [
+    {
+     "name": "hpName",
+     "type": "Text",
+     "center": [
+      392,
+      60
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "豆友",
+     "fs": 29,
+     "color": "#3A1A0CFF",
+     "weight": 800
+    },
+    {
+     "name": "hpSub",
+     "type": "Text",
+     "center": [
+      392,
+      94
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "已打 0 局 · 声望 0",
+     "fs": 21,
+     "color": "#5E3A22FF",
+     "weight": 500
+    },
+    {
+     "name": "hpCoins",
+     "type": "Text",
+     "center": [
+      685,
+      63
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "0",
+     "fs": 31,
+     "color": "#9C1E0EFF",
+     "weight": 800
+    },
+    {
+     "name": "span",
+     "type": "Text",
+     "center": [
+      685,
+      92
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "豆币",
+     "fs": 19,
+     "color": "#5E3A22FF",
+     "weight": 500
+    },
+    {
+     "name": "chSeal",
+     "type": "Text",
+     "center": [
+      114,
+      226
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "单挑",
+     "fs": 40,
+     "color": "#FBF3E0FF",
+     "weight": 800
+    },
+    {
+     "name": "b",
+     "type": "Text",
+     "center": [
+      430,
+      187
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "一对一，五格出招",
+     "fs": 27,
+     "color": "#3A1A0CFF",
+     "weight": 800
+    },
+    {
+     "name": "i",
+     "type": "Text",
+     "center": [
+      430,
+      223
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "连击越高，鬼脸越狠",
+     "fs": 22,
+     "color": "#5E3A22FF",
+     "weight": 500
+    },
+    {
+     "name": "em",
+     "type": "Text",
+     "center": [
+      431,
+      255
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "产物 · 鬼脸 → 豆藏第一栏",
+     "fs": 20,
+     "color": "#9C1E0EFF",
+     "weight": 500
+    },
+    {
+     "name": "chArrow",
+     "type": "Text",
+     "center": [
+      692,
+      214
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "›",
+     "fs": 42,
+     "color": "#9C1E0EFF",
+     "weight": 800
+    },
+    {
+     "name": "chSeal_2",
+     "type": "Text",
+     "center": [
+      113,
+      380
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "群殴",
+     "fs": 40,
+     "color": "#FBF3E0FF",
+     "weight": 800
+    },
+    {
+     "name": "b_2",
+     "type": "Text",
+     "center": [
+      431,
+      352
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "五只豆，一起打",
+     "fs": 27,
+     "color": "#3A1A0CFF",
+     "weight": 800
+    },
+    {
+     "name": "i_2",
+     "type": "Text",
+     "center": [
+      430,
+      389
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "一轮定胜负，越乱越好看",
+     "fs": 22,
+     "color": "#5E3A22FF",
+     "weight": 500
+    },
+    {
+     "name": "em_2",
+     "type": "Text",
+     "center": [
+      430,
+      421
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "产物 · 群像 → 按日归档",
+     "fs": 20,
+     "color": "#9C1E0EFF",
+     "weight": 500
+    },
+    {
+     "name": "chArrow_2",
+     "type": "Text",
+     "center": [
+      692,
+      389
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "›",
+     "fs": 42,
+     "color": "#9C1E0EFF",
+     "weight": 800
+    },
+    {
+     "name": "chSeal_3",
+     "type": "Text",
+     "center": [
+      113,
+      550
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "闯关",
+     "fs": 40,
+     "color": "#FBF3E0FF",
+     "weight": 800
+    },
+    {
+     "name": "b_3",
+     "type": "Text",
+     "center": [
+      430,
+      514
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "还在做，先别急",
+     "fs": 27,
+     "color": "#3A1A0CFF",
+     "weight": 800
+    },
+    {
+     "name": "i_3",
+     "type": "Text",
+     "center": [
+      430,
+      551
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "擂台和群殴先玩个够",
+     "fs": 22,
+     "color": "#5E3A22FF",
+     "weight": 500
+    },
+    {
+     "name": "em_3",
+     "type": "Text",
+     "center": [
+      431,
+      583
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "暂未开放 · 点一下看说明",
+     "fs": 20,
+     "color": "#9C1E0EFF",
+     "weight": 500
+    },
+    {
+     "name": "chArrow_3",
+     "type": "Text",
+     "center": [
+      692,
+      543
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "›",
+     "fs": 42,
+     "color": "#9C1E0EFF",
+     "weight": 800
+    },
+    {
+     "name": "b_4",
+     "type": "Text",
+     "center": [
+      73,
+      653
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "最新鬼脸",
+     "fs": 25,
+     "color": "#3A1A0CFF",
+     "weight": 800
+    },
+    {
+     "name": "hfAll",
+     "type": "Text",
+     "center": [
+      674,
+      655
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "全部 0 张 ›",
+     "fs": 21,
+     "color": "#9C1E0EFF",
+     "weight": 500
+    },
+    {
+     "name": "hfEmpty",
+     "type": "Text",
+     "center": [
+      375,
+      775
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "还没有鬼脸 · 打一局，结算时挑一帧存进豆藏",
+     "fs": 21,
+     "color": "#5E3A22FF",
+     "weight": 500
+    },
+    {
+     "name": "span_2",
+     "type": "Text",
+     "center": [
+      169,
+      931
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "玩法",
+     "fs": 24,
+     "color": "#9C1E0EFF",
+     "weight": 800
+    },
+    {
+     "name": "span_3",
+     "type": "Text",
+     "center": [
+      492,
+      931
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "豆藏",
+     "fs": 24,
+     "color": "#9C1E0EFF",
+     "weight": 800
+    },
+    {
+     "name": "adB1_lb",
+     "type": "Text",
+     "center": [
+      321,
+      1040
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "预约快画 · 3 次",
+     "fs": 25,
+     "color": "#9C1E0EFF"
+    },
+    {
+     "name": "tag",
+     "type": "Text",
+     "center": [
+      223,
+      1042
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "内测",
+     "fs": 19,
+     "color": "#FFF6E4FF",
+     "weight": 800
+    },
+    {
+     "name": "adB3_lb",
+     "type": "Text",
+     "center": [
+      321,
+      1137
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "香火券 · 5 次",
+     "fs": 25,
+     "color": "#9C1E0EFF"
+    },
+    {
+     "name": "tag_2",
+     "type": "Text",
+     "center": [
+      236,
+      1138
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "内测",
+     "fs": 19,
+     "color": "#FFF6E4FF",
+     "weight": 800
+    },
+    {
+     "name": "build",
+     "type": "Text",
+     "center": [
+      365,
+      1409
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "build 1232·v41节奏精度·P1定点修正 按 AUDIO-AUDIT-1233 的 P1 建议：BGM 调度 25ms/预排 .2s、L2 升调层量化到 16 分网格（L1 主打击仍即时）、侧链凹陷缩到 0.09s、处决静音窗限频 3s、心跳阈值滞回与确定性 LCG；13 冻结函数体与成画数据零改。 按老大",
+     "fs": 23,
+     "color": "#6E6150FF",
+     "weight": 500
+    },
+    {
+     "name": "i_4",
+     "type": "Text",
+     "center": [
+      63,
+      130
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "✦",
+     "fs": 65,
+     "color": "#A83324FF",
+     "weight": 500
+    },
+    {
+     "name": "i_5",
+     "type": "Text",
+     "center": [
+      681,
+      142
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "★",
+     "fs": 58,
+     "color": "#A83324FF",
+     "weight": 500
+    },
+    {
+     "name": "i_6",
+     "type": "Text",
+     "center": [
+      73,
+      1443
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "啪！",
+     "fs": 50,
+     "color": "#A83324FF",
+     "weight": 500
+    },
+    {
+     "name": "i_7",
+     "type": "Text",
+     "center": [
+      682,
+      1463
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "✿",
+     "fs": 54,
+     "color": "#A83324FF",
+     "weight": 500
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "fromElements": 54,
+  "panels": 8,
+  "hots": 7,
+  "texts": 33
+ }
+}

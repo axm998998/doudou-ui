@@ -1,0 +1,527 @@
+{
+ "version": "skeleton-1227",
+ "source": "tools/gen-skeleton-screens.mjs ← h5-layout.json states/elements（end 子树）",
+ "screen": "S7_结算海报",
+ "skeleton": true,
+ "note": "骨架清单：文字/面板/热区按 H5 真源对位；素材图未到，sprite 缺省不上图；上线前须换实素材并复跑 check-ui。",
+ "basis": {
+  "canvas": [
+   750,
+   1472
+  ],
+  "from": [
+   390,
+   844
+  ],
+  "scale": 1.9230769230769231
+ },
+ "adapt": {
+  "mainline_design": [
+   390,
+   844
+  ],
+  "policy": "SHOW_ALL（fitWidth+fitHeight）",
+  "k": 0.52,
+  "to_cocos": "localX=(x-375)*k ; localY=(736-y)*k（整棵 UI 子树 scale=k 一次，子节点仍用 750 基准坐标）",
+  "safe_area": "顶栏带 y∈[0,150] 挂顶部 Widget；44 逻辑 px 热区 = 85 设计 px（已对 Button 扩边）"
+ },
+ "assetRoot": "fx-assets/s7/",
+ "layers": [
+  {
+   "name": "L0_base",
+   "z": 0,
+   "nodes": [
+    {
+     "name": "bg",
+     "type": "Panel",
+     "center": [
+      375,
+      736
+     ],
+     "size": [
+      750,
+      1472
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 0,
+     "fill": "#F5EFE3FF"
+    }
+   ]
+  },
+  {
+   "name": "L1_panel",
+   "z": 30,
+   "nodes": [
+    {
+     "name": "end",
+     "type": "Panel",
+     "center": [
+      375,
+      736
+     ],
+     "size": [
+      750,
+      1472
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 30,
+     "radius": 0,
+     "fill": "#F5E9D0FF",
+     "img": true
+    },
+    {
+     "name": "memeline_bg",
+     "type": "Panel",
+     "center": [
+      375,
+      100
+     ],
+     "size": [
+      238,
+      85
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 30,
+     "fill": "#FBF3E0FF",
+     "radius": 190
+    }
+   ]
+  },
+  {
+   "name": "L2_hot",
+   "z": 40,
+   "nodes": [
+    {
+     "name": "endBtns",
+     "type": "Button",
+     "center": [
+      375,
+      362
+     ],
+     "size": [
+      665,
+      231
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 40,
+     "hit": {
+      "shape": "rect",
+      "w": 665,
+      "h": 231
+     }
+    },
+    {
+     "name": "btnCollect",
+     "type": "Button",
+     "center": [
+      200,
+      312
+     ],
+     "size": [
+      298,
+      100
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 40,
+     "hit": {
+      "shape": "rect",
+      "w": 298,
+      "h": 100
+     },
+     "text": "顺手留一张"
+    },
+    {
+     "name": "btnCont",
+     "type": "Button",
+     "center": [
+      532,
+      312
+     ],
+     "size": [
+      335,
+      100
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 40,
+     "hit": {
+      "shape": "rect",
+      "w": 335,
+      "h": 100
+     },
+     "text": "接着逗一会儿",
+     "fill": "#FBF3E0FF"
+    },
+    {
+     "name": "btnShopEnd",
+     "type": "Button",
+     "center": [
+      375,
+      435
+     ],
+     "size": [
+      190,
+      85
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 40,
+     "hit": {
+      "shape": "rect",
+      "w": 190,
+      "h": 85
+     },
+     "text": "去画室",
+     "fill": "#FBF3E0FF"
+    },
+    {
+     "name": "endMoreToggle",
+     "type": "Button",
+     "center": [
+      375,
+      542
+     ],
+     "size": [
+      190,
+      85
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 40,
+     "hit": {
+      "shape": "rect",
+      "w": 190,
+      "h": 85
+     },
+     "text": "更多 ↄ",
+     "fill": "#FBF3E0FF"
+    },
+    {
+     "name": "endhint",
+     "type": "Button",
+     "center": [
+      375,
+      635
+     ],
+     "size": [
+      85,
+      92
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 40,
+     "hit": {
+      "shape": "rect",
+      "w": 85,
+      "h": 92
+     },
+     "fill": "#FBF3E0FF"
+    },
+    {
+     "name": "endshare",
+     "type": "Button",
+     "center": [
+      375,
+      754
+     ],
+     "size": [
+      665,
+      131
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 40,
+     "hit": {
+      "shape": "rect",
+      "w": 665,
+      "h": 131
+     },
+     "text": "↗ 顺手转发这一幅 · 高清画（彩蛋）",
+     "fill": "#FBF3E0FF"
+    },
+    {
+     "name": "endresume",
+     "type": "Button",
+     "center": [
+      375,
+      894
+     ],
+     "size": [
+      479,
+      92
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 40,
+     "hit": {
+      "shape": "rect",
+      "w": 479,
+      "h": 92
+     },
+     "text": "↺ 续打这一局 · 不清空画面",
+     "fill": "#FBF3E0FF"
+    },
+    {
+     "name": "endBackHall",
+     "type": "Button",
+     "center": [
+      375,
+      1000
+     ],
+     "size": [
+      260,
+      92
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 40,
+     "hit": {
+      "shape": "rect",
+      "w": 260,
+      "h": 92
+     },
+     "text": "← 返回擂台大厅",
+     "fill": "#FBF3E0FF"
+    }
+   ]
+  },
+  {
+   "name": "L3_text",
+   "z": 42,
+   "nodes": [
+    {
+     "name": "memeline",
+     "type": "Text",
+     "center": [
+      375,
+      100
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "装裱这一幅 ›",
+     "fs": 27,
+     "color": "#9C1E0EFF",
+     "weight": 800
+    },
+    {
+     "name": "btnCollect_lb",
+     "type": "Text",
+     "center": [
+      200,
+      312
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "顺手留一张",
+     "fs": 33,
+     "color": "#FFF6E4FF"
+    },
+    {
+     "name": "btnCont_lb",
+     "type": "Text",
+     "center": [
+      532,
+      312
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "接着逗一会儿",
+     "fs": 33,
+     "color": "#9C1E0EFF"
+    },
+    {
+     "name": "btnShopEnd_lb",
+     "type": "Text",
+     "center": [
+      375,
+      435
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "去画室",
+     "fs": 29,
+     "color": "#9C1E0EFF"
+    },
+    {
+     "name": "endMoreToggle_lb",
+     "type": "Text",
+     "center": [
+      375,
+      542
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "更多 ↄ",
+     "fs": 27,
+     "color": "#9C1E0EFF"
+    },
+    {
+     "name": "endshare_lb",
+     "type": "Text",
+     "center": [
+      375,
+      754
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "↗ 顺手转发这一幅 · 高清画（彩蛋）",
+     "fs": 33,
+     "color": "#9C1E0EFF"
+    },
+    {
+     "name": "endresume_lb",
+     "type": "Text",
+     "center": [
+      375,
+      894
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "↺ 续打这一局 · 不清空画面",
+     "fs": 33,
+     "color": "#9C1E0EFF"
+    },
+    {
+     "name": "endBackHall_lb",
+     "type": "Text",
+     "center": [
+      375,
+      1000
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "← 返回擂台大厅",
+     "fs": 25,
+     "color": "#9C1E0EFF"
+    },
+    {
+     "name": "i",
+     "type": "Text",
+     "center": [
+      63,
+      130
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "✦",
+     "fs": 65,
+     "color": "#A83324FF",
+     "weight": 500
+    },
+    {
+     "name": "i_2",
+     "type": "Text",
+     "center": [
+      681,
+      142
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "★",
+     "fs": 58,
+     "color": "#A83324FF",
+     "weight": 500
+    },
+    {
+     "name": "i_3",
+     "type": "Text",
+     "center": [
+      73,
+      1443
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "啪！",
+     "fs": 50,
+     "color": "#A83324FF",
+     "weight": 500
+    },
+    {
+     "name": "i_4",
+     "type": "Text",
+     "center": [
+      682,
+      1463
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "✿",
+     "fs": 54,
+     "color": "#A83324FF",
+     "weight": 500
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "fromElements": 19,
+  "panels": 2,
+  "hots": 9,
+  "texts": 12
+ }
+}

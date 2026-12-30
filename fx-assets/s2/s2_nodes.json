@@ -1,0 +1,506 @@
+{
+  "version": "v3.1-cocos-s2probe",
+  "source": "handoff/cocos/S2_单挑-节点表.json",
+  "basis": {
+    "canvas": [
+      750,
+      1472
+    ],
+    "origin": "top-left",
+    "unit": "1x px"
+  },
+  "adapt": {
+    "mainline_design": [
+      390,
+      844
+    ],
+    "policy": "SHOW_ALL（fitWidth + fitHeight）",
+    "k": 0.52,
+    "to_cocos": "localX = (x - 375) * k ; localY = (736 - y) * k（整棵 UI 子树 scale = k 一次，子节点仍用 750 基准坐标）",
+    "bg_rule": "L0 背景不随 UI 子树缩放：按视口 cover 或纵向延展，不拉伸 UI",
+    "safe_area": "顶栏 3 个圆键圆心 y=84、⌀76（画布 92×100，锚点 (0.5, 0.54) → 画布上沿 84−46=38 基准）；刘海安全区 88–118 覆盖其上沿 → 顶栏挂安全区顶部 Widget，整体下移到安全区下沿再按稿内间距排",
+    "anchor_convention": "锚点一律为 Cocos UITransform 口径（x 自左、y 自底向上）：圆键 92×100 → (0.5, 0.54) = 自底 54；五键 240×250 → (0.5, 0.464) = 自底 116。节点 center 坐标 = 圆心 / 键心（750 基准，左上原点）",
+    "show_all_offsets": "390×844：屏上 px = 39.28 + 基准 y × 0.52（上下各留白 39.28 px）；通用：留白 = (SH − 1472×s)/2，s = min(SW/750, SH/1472)"
+  },
+  "layers": [
+    {
+      "name": "L0_bg",
+      "z": 0,
+      "nodes": [
+        {
+          "name": "bg",
+          "type": "Sprite",
+          "sprite": "bg/bg_night.png",
+          "center": [
+            375,
+            736
+          ],
+          "rect": [
+            0,
+            0,
+            750,
+            1472
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "z": 0
+        }
+      ]
+    },
+    {
+      "name": "L1_stage（占位层，待主美拆分）",
+      "z": 10,
+      "nodes": [
+        {
+          "name": "stage_ref",
+          "type": "Sprite",
+          "sprite": "ref/S2_单挑.png",
+          "center": [
+            375,
+            736
+          ],
+          "rect": [
+            0,
+            0,
+            750,
+            1472
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "z": 10,
+          "placeholder": true
+        }
+      ]
+    },
+    {
+      "name": "L1B_bean",
+      "z": 20,
+      "nodes": [
+        {
+          "name": "bean_ref",
+          "type": "Sprite",
+          "center": [
+            375,
+            736
+          ],
+          "size": [
+            750,
+            1472
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "z": 20,
+          "sprite": "bean/L20_bean.png"
+        }
+      ]
+    },
+    {
+      "name": "L2_topbar",
+      "z": 30,
+      "nodes": [
+        {
+          "name": "btn_back",
+          "type": "Button",
+          "sprite": "ui/ui_widget_tool76_normal@v1.png",
+          "center": [
+            84,
+            84
+          ],
+          "size": [
+            92,
+            100
+          ],
+          "anchor": [
+            0.5,
+            0.54
+          ],
+          "icon": "icons/icon_ui_back_128@v1.png",
+          "icon_size": 28,
+          "icon_tint": "#FFF1D6",
+          "z": 34,
+          "round_d": 76,
+          "hit": {
+            "shape": "circle",
+            "d": 76
+          }
+        },
+        {
+          "name": "btn_pause",
+          "type": "Button",
+          "sprite": "ui/ui_widget_tool76_normal@v1.png",
+          "center": [
+            576,
+            84
+          ],
+          "size": [
+            92,
+            100
+          ],
+          "anchor": [
+            0.5,
+            0.54
+          ],
+          "icon": "icons/icon_ui_pause_128@v1.png",
+          "icon_size": 26,
+          "icon_tint": "#FFF1D6",
+          "z": 34,
+          "round_d": 76,
+          "hit": {
+            "shape": "circle",
+            "d": 76
+          }
+        },
+        {
+          "name": "btn_swap",
+          "type": "Button",
+          "sprite": "ui/ui_widget_tool76_normal@v1.png",
+          "center": [
+            666,
+            84
+          ],
+          "size": [
+            92,
+            100
+          ],
+          "anchor": [
+            0.5,
+            0.54
+          ],
+          "icon": "icons/icon_ui_swap_128@v1.png",
+          "icon_size": 26,
+          "icon_tint": "#FFF1D6",
+          "z": 34,
+          "round_d": 76,
+          "hit": {
+            "shape": "circle",
+            "d": 76
+          }
+        },
+        {
+          "name": "topbar_note",
+          "type": "Note"
+        }
+      ]
+    },
+    {
+      "name": "L3A_statuspill（状态胶囊底 · 九宫格 · 在 L3 文字之下）",
+      "z": 38,
+      "nodes": [
+        {
+          "name": "status_pill",
+          "type": "Sprite",
+          "sprite": "ui/ui_widget_statuspill@v1.png",
+          "center": [
+            375,
+            1378
+          ],
+          "size": [
+            578,
+            64
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "z": 38,
+          "nine": {
+            "left": 28,
+            "top": 28,
+            "right": 28,
+            "bottom": 24
+          },
+          "stretch": "horizontal"
+        }
+      ]
+    },
+    {
+      "name": "L3_text（稿面为贴纸艺术字，引擎内 Label 需描边 2–4px + 下投影）",
+      "z": 40,
+      "nodes": [
+        {
+          "name": "t_title",
+          "type": "Text",
+          "center": [
+            314,
+            96
+          ],
+          "text": "单挑",
+          "fs": 70,
+          "color": "#FFF1D6",
+          "weight": 900
+        },
+        {
+          "name": "t_hp",
+          "type": "Text",
+          "center": [
+            668,
+            207
+          ],
+          "text": "58%",
+          "fs": 34,
+          "color": "#FFF1D6",
+          "weight": 900
+        },
+        {
+          "name": "t_combo_lb",
+          "type": "Text",
+          "center": [
+            104,
+            292
+          ],
+          "text": "连击",
+          "fs": 28,
+          "color": "#FFF1D6",
+          "weight": 800
+        },
+        {
+          "name": "t_combo_val",
+          "type": "Text",
+          "center": [
+            158,
+            352
+          ],
+          "text": "× 12",
+          "fs": 84,
+          "color": "#FFE08A",
+          "weight": 900
+        },
+        {
+          "name": "t_combo_pill",
+          "type": "Text",
+          "center": [
+            210,
+            425
+          ],
+          "text": "手感火热 · 形变 +20%",
+          "fs": 22,
+          "color": "#FFF1D6",
+          "weight": 800
+        },
+        {
+          "name": "t_pa",
+          "type": "Text",
+          "center": [
+            566,
+            322
+          ],
+          "text": "",
+          "fs": 86,
+          "color": "#FFE08A",
+          "weight": 900
+        },
+        {
+          "name": "t_dmg",
+          "type": "Text",
+          "center": [
+            648,
+            486
+          ],
+          "text": "",
+          "fs": 44,
+          "color": "#FFF1D6",
+          "weight": 900
+        },
+        {
+          "name": "t_hint",
+          "type": "Text",
+          "center": [
+            375,
+            1326
+          ],
+          "text": "点按五键 · 豆身八方向可击",
+          "fs": 20,
+          "color": "#FFF1D6",
+          "weight": 700,
+          "z": 40
+        },
+        {
+          "name": "t_status",
+          "type": "Text",
+          "center": [
+            375,
+            1378
+          ],
+          "text": "当前：亲亲 · 牙咬 ｜ 本局 00:42",
+          "fs": 20,
+          "color": "#FFF1D6",
+          "weight": 700,
+          "z": 40
+        }
+      ]
+    },
+    {
+      "name": "L4_keys（五键 · keys_1x）",
+      "z": 56,
+      "nodes": [
+        {
+          "name": "key_momo",
+          "type": "Button",
+          "sprite": "keys/ui_key_momo_normal@v1.png",
+          "center": [
+            87,
+            1194
+          ],
+          "size": [
+            240,
+            250
+          ],
+          "anchor": [
+            0.5,
+            0.464
+          ],
+          "hit": {
+            "shape": "circle",
+            "d": 130,
+            "r": 65,
+            "center": "键心"
+          },
+          "label": "摸摸",
+          "z": 56,
+          "act": "momo",
+          "sprite_states": [
+            "keys/ui_key_momo_normal@v1.png",
+            "keys/ui_key_momo_on@v1.png",
+            "keys/ui_key_momo_pressed@v1.png"
+          ],
+          "key_diameter": 124
+        },
+        {
+          "name": "key_chui",
+          "type": "Button",
+          "sprite": "keys/ui_key_chui_normal@v1.png",
+          "center": [
+            231,
+            1194
+          ],
+          "size": [
+            240,
+            250
+          ],
+          "anchor": [
+            0.5,
+            0.464
+          ],
+          "hit": {
+            "shape": "circle",
+            "d": 130,
+            "r": 65,
+            "center": "键心"
+          },
+          "label": "捶捶",
+          "z": 56,
+          "act": "chui",
+          "sprite_states": [
+            "keys/ui_key_chui_normal@v1.png",
+            "keys/ui_key_chui_on@v1.png",
+            "keys/ui_key_chui_pressed@v1.png"
+          ],
+          "key_diameter": 124
+        },
+        {
+          "name": "key_qin",
+          "type": "Button",
+          "sprite": "keys/ui_key_qin_normal@v1.png",
+          "center": [
+            375,
+            1194
+          ],
+          "size": [
+            240,
+            250
+          ],
+          "anchor": [
+            0.5,
+            0.464
+          ],
+          "hit": {
+            "shape": "circle",
+            "d": 130,
+            "r": 65,
+            "center": "键心"
+          },
+          "label": "亲亲",
+          "z": 56,
+          "act": "qin",
+          "sprite_states": [
+            "keys/ui_key_qin_normal@v1.png",
+            "keys/ui_key_qin_on@v1.png",
+            "keys/ui_key_qin_pressed@v1.png"
+          ],
+          "key_diameter": 124
+        },
+        {
+          "name": "key_nie",
+          "type": "Button",
+          "sprite": "keys/ui_key_nie_normal@v1.png",
+          "center": [
+            519,
+            1194
+          ],
+          "size": [
+            240,
+            250
+          ],
+          "anchor": [
+            0.5,
+            0.464
+          ],
+          "hit": {
+            "shape": "circle",
+            "d": 130,
+            "r": 65,
+            "center": "键心"
+          },
+          "label": "捏捏",
+          "z": 56,
+          "act": "nie",
+          "sprite_states": [
+            "keys/ui_key_nie_normal@v1.png",
+            "keys/ui_key_nie_on@v1.png",
+            "keys/ui_key_nie_pressed@v1.png"
+          ],
+          "key_diameter": 124
+        },
+        {
+          "name": "key_cai",
+          "type": "Button",
+          "sprite": "keys/ui_key_cai_normal@v1.png",
+          "center": [
+            663,
+            1194
+          ],
+          "size": [
+            240,
+            250
+          ],
+          "anchor": [
+            0.5,
+            0.464
+          ],
+          "hit": {
+            "shape": "circle",
+            "d": 130,
+            "r": 65,
+            "center": "键心"
+          },
+          "label": "踩踩",
+          "z": 56,
+          "act": "cai",
+          "sprite_states": [
+            "keys/ui_key_cai_normal@v1.png",
+            "keys/ui_key_cai_on@v1.png",
+            "keys/ui_key_cai_pressed@v1.png"
+          ],
+          "key_diameter": 124
+        }
+      ]
+    }
+  ],
+  "assetRoot": "ui/s2probe/"
+}

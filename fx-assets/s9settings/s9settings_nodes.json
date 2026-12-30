@@ -1,0 +1,509 @@
+{
+ "version": "skeleton-1227",
+ "source": "tools/gen-skeleton-screens.mjs ← h5-layout.json states/elements（voicePop 子树）",
+ "screen": "S9_设置",
+ "skeleton": true,
+ "note": "骨架清单：文字/面板/热区按 H5 真源对位；素材图未到，sprite 缺省不上图；上线前须换实素材并复跑 check-ui。",
+ "basis": {
+  "canvas": [
+   750,
+   1472
+  ],
+  "from": [
+   390,
+   844
+  ],
+  "scale": 1.9230769230769231
+ },
+ "adapt": {
+  "mainline_design": [
+   390,
+   844
+  ],
+  "policy": "SHOW_ALL（fitWidth+fitHeight）",
+  "k": 0.52,
+  "to_cocos": "localX=(x-375)*k ; localY=(736-y)*k（整棵 UI 子树 scale=k 一次，子节点仍用 750 基准坐标）",
+  "safe_area": "顶栏带 y∈[0,150] 挂顶部 Widget；44 逻辑 px 热区 = 85 设计 px（已对 Button 扩边）"
+ },
+ "assetRoot": "fx-assets/s9/",
+ "layers": [
+  {
+   "name": "L0_base",
+   "z": 0,
+   "nodes": [
+    {
+     "name": "bg",
+     "type": "Panel",
+     "center": [
+      375,
+      736
+     ],
+     "size": [
+      750,
+      1472
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 0,
+     "fill": "#F5EFE3FF"
+    }
+   ]
+  },
+  {
+   "name": "L1_panel",
+   "z": 30,
+   "nodes": [
+    {
+     "name": "voicePop",
+     "type": "Panel",
+     "center": [
+      375,
+      736
+     ],
+     "size": [
+      750,
+      1472
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 30,
+     "radius": 0,
+     "fill": "#3A1A0C42"
+    },
+    {
+     "name": "vpCard",
+     "type": "Panel",
+     "center": [
+      481,
+      415
+     ],
+     "size": [
+      485,
+      462
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 30,
+     "radius": 31,
+     "fill": "#FBF3E0FF"
+    },
+    {
+     "name": "vpSw",
+     "type": "Panel",
+     "center": [
+      635,
+      342
+     ],
+     "size": [
+      77,
+      42
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 30,
+     "radius": 1921,
+     "fill": "#FBC60FFF"
+    },
+    {
+     "name": "i",
+     "type": "Panel",
+     "center": [
+      652,
+      342
+     ],
+     "size": [
+      31,
+      31
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 30,
+     "radius": 96,
+     "fill": "#FFFDF5FF"
+    },
+    {
+     "name": "vpSw_2",
+     "type": "Panel",
+     "center": [
+      635,
+      454
+     ],
+     "size": [
+      77,
+      42
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 30,
+     "radius": 1921,
+     "fill": "#FBC60FFF"
+    },
+    {
+     "name": "i_2",
+     "type": "Panel",
+     "center": [
+      652,
+      454
+     ],
+     "size": [
+      31,
+      31
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 30,
+     "radius": 96,
+     "fill": "#FFFDF5FF"
+    },
+    {
+     "name": "vpSw_3",
+     "type": "Panel",
+     "center": [
+      635,
+      565
+     ],
+     "size": [
+      77,
+      42
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 30,
+     "radius": 1921,
+     "fill": "#FBC60FFF"
+    },
+    {
+     "name": "i_3",
+     "type": "Panel",
+     "center": [
+      652,
+      565
+     ],
+     "size": [
+      31,
+      31
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 30,
+     "radius": 96,
+     "fill": "#FFFDF5FF"
+    }
+   ]
+  },
+  {
+   "name": "L2_hot",
+   "z": 40,
+   "nodes": [
+    {
+     "name": "btnVoiceClose",
+     "type": "Button",
+     "center": [
+      660,
+      244
+     ],
+     "size": [
+      85,
+      85
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 40,
+     "hit": {
+      "shape": "rect",
+      "w": 85,
+      "h": 85
+     },
+     "text": "✕"
+    },
+    {
+     "name": "sndMusic",
+     "type": "Button",
+     "center": [
+      481,
+      342
+     ],
+     "size": [
+      431,
+      100
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 40,
+     "hit": {
+      "shape": "rect",
+      "w": 431,
+      "h": 100
+     },
+     "fill": "#FFF7DFFF"
+    },
+    {
+     "name": "sndVoice",
+     "type": "Button",
+     "center": [
+      481,
+      454
+     ],
+     "size": [
+      431,
+      100
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 40,
+     "hit": {
+      "shape": "rect",
+      "w": 431,
+      "h": 100
+     },
+     "fill": "#FFF7DFFF"
+    },
+    {
+     "name": "sndSfx",
+     "type": "Button",
+     "center": [
+      481,
+      565
+     ],
+     "size": [
+      431,
+      100
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 40,
+     "hit": {
+      "shape": "rect",
+      "w": 431,
+      "h": 100
+     },
+     "fill": "#FFF7DFFF"
+    }
+   ]
+  },
+  {
+   "name": "L3_text",
+   "z": 42,
+   "nodes": [
+    {
+     "name": "b",
+     "type": "Text",
+     "center": [
+      304,
+      244
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "配音",
+     "fs": 31,
+     "color": "#3A1A0CFF",
+     "weight": 800
+    },
+    {
+     "name": "btnVoiceClose_lb",
+     "type": "Text",
+     "center": [
+      660,
+      244
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "✕",
+     "fs": 29,
+     "color": "#8A6A4AFF"
+    },
+    {
+     "name": "vpIco",
+     "type": "Text",
+     "center": [
+      310,
+      342
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "♪",
+     "fs": 33,
+     "color": "#9C1E0EFF",
+     "weight": 800
+    },
+    {
+     "name": "vpName",
+     "type": "Text",
+     "center": [
+      377,
+      342
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "音乐",
+     "fs": 29,
+     "color": "#3A1A0CFF",
+     "weight": 800
+    },
+    {
+     "name": "vpDesc",
+     "type": "Text",
+     "center": [
+      502,
+      342
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "背景音乐与心跳",
+     "fs": 22,
+     "color": "#8A6A4AFF",
+     "weight": 500
+    },
+    {
+     "name": "vpIco_2",
+     "type": "Text",
+     "center": [
+      310,
+      454
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "☻",
+     "fs": 33,
+     "color": "#9C1E0EFF",
+     "weight": 800
+    },
+    {
+     "name": "vpName_2",
+     "type": "Text",
+     "center": [
+      377,
+      454
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "人声",
+     "fs": 29,
+     "color": "#3A1A0CFF",
+     "weight": 800
+    },
+    {
+     "name": "vpDesc_2",
+     "type": "Text",
+     "center": [
+      502,
+      454
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "豆豆说话",
+     "fs": 22,
+     "color": "#8A6A4AFF",
+     "weight": 500
+    },
+    {
+     "name": "vpIco_3",
+     "type": "Text",
+     "center": [
+      310,
+      565
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "✦",
+     "fs": 33,
+     "color": "#9C1E0EFF",
+     "weight": 800
+    },
+    {
+     "name": "vpName_3",
+     "type": "Text",
+     "center": [
+      377,
+      565
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "音效",
+     "fs": 29,
+     "color": "#3A1A0CFF",
+     "weight": 800
+    },
+    {
+     "name": "vpDesc_3",
+     "type": "Text",
+     "center": [
+      502,
+      565
+     ],
+     "anchor": [
+      0.5,
+      0.5
+     ],
+     "z": 42,
+     "text": "打击拟声与叹词",
+     "fs": 22,
+     "color": "#8A6A4AFF",
+     "weight": 500
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "fromElements": 23,
+  "panels": 8,
+  "hots": 4,
+  "texts": 11
+ }
+}
