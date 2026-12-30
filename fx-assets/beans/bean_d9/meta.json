@@ -1,0 +1,51 @@
+{
+  "source": "assets/resources/ui/s2probe/bean/L20_bean.png",
+  "sourceSize": [
+    750,
+    1472
+  ],
+  "beanBBox": [
+    209,
+    347,
+    524,
+    946
+  ],
+  "canvas": 256,
+  "featureRegion": [
+    86,
+    98,
+    182,
+    205
+  ],
+  "maskPixels": 6162,
+  "activityBBox": [
+    85,
+    97,
+    182,
+    205
+  ],
+  "bodyAlphaBBox": [
+    60,
+    0,
+    195,
+    256
+  ],
+  "files": [
+    "body.png",
+    "pain_01.png",
+    "pain_02.png",
+    "pain_03.png",
+    "pain_04.png",
+    "pain_05.png",
+    "pain_06.png",
+    "pain_07.png",
+    "pain_08.png",
+    "pain_09.png",
+    "f01.png",
+    "f10.png",
+    "f12.png",
+    "f14.png",
+    "f23.png"
+  ],
+  "deterministic": true
+}
