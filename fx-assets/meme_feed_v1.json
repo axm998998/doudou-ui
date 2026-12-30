@@ -1,0 +1,164 @@
+{
+  "_note": "占位演示内容：句子为本机编写的联调样例，非真实热梗数据；远程域名备案后由后台真实下发替换。publishedAt 为绝对毫秒，与 MEME_NOW_BASE 同一坐标系。",
+  "version": 1,
+  "halfLifeHours": 72,
+  "heatRef": 10000,
+  "fatigueHalfLifeHours": 6,
+  "sceneFloor": 0.15,
+  "weights": {
+    "heat": 0.32,
+    "fresh": 0.26,
+    "scene": 0.32,
+    "boost": 0.1,
+    "fatigue": 0.55
+  },
+  "items": [
+    {
+      "id": "v1-01",
+      "text": "尊嘟假嘟？",
+      "heat": 9800,
+      "publishedAt": 1766596400000,
+      "scenes": [
+        "mode:duel",
+        "phase:open",
+        "move:momo"
+      ],
+      "boost": 0.2,
+      "slot": "bottom"
+    },
+    {
+      "id": "v1-02",
+      "text": "我直接一个啪！",
+      "heat": 7600,
+      "publishedAt": 1766589200000,
+      "scenes": [
+        "phase:open",
+        "combo:0"
+      ],
+      "boost": 0,
+      "slot": "left"
+    },
+    {
+      "id": "v1-03",
+      "text": "泰裤辣",
+      "heat": 9100,
+      "publishedAt": 1766384000000,
+      "scenes": [
+        "mode:duel",
+        "rank:high"
+      ],
+      "boost": 0.1,
+      "slot": "right"
+    },
+    {
+      "id": "v1-04",
+      "text": "咚，退退退",
+      "heat": 5400,
+      "publishedAt": 1766571200000,
+      "scenes": [
+        "phase:mid",
+        "move:chui"
+      ],
+      "boost": 0,
+      "slot": "vright"
+    },
+    {
+      "id": "v1-05",
+      "text": "咻——已读乱回",
+      "heat": 6200,
+      "publishedAt": 1766592800000,
+      "scenes": [
+        "phase:mid",
+        "move:nie",
+        "combo:2"
+      ],
+      "boost": 0.15,
+      "slot": "vleft"
+    },
+    {
+      "id": "v1-06",
+      "text": "哈基米，咔",
+      "heat": 8300,
+      "publishedAt": 1766582000000,
+      "scenes": [
+        "phase:finale",
+        "move:qin"
+      ],
+      "boost": 0,
+      "slot": "bottom"
+    },
+    {
+      "id": "v1-07",
+      "text": "呼，这把稳了",
+      "heat": 4100,
+      "publishedAt": 1766492000000,
+      "scenes": [
+        "phase:finale",
+        "rank:mid"
+      ],
+      "boost": 0,
+      "slot": "left"
+    },
+    {
+      "id": "v1-08",
+      "text": "尊嘟，再来亿下",
+      "heat": 7000,
+      "publishedAt": 1766598200000,
+      "scenes": [
+        "mode:duel",
+        "combo:1",
+        "mood:high"
+      ],
+      "boost": 0.25,
+      "slot": "right"
+    },
+    {
+      "id": "v1-09",
+      "text": "咻，这波在大气层",
+      "heat": 5200,
+      "publishedAt": 1766528000000,
+      "scenes": [
+        "move:cai",
+        "wave:3"
+      ],
+      "boost": 0.05,
+      "slot": "vright"
+    },
+    {
+      "id": "v1-10",
+      "text": "啊对对对",
+      "heat": 8800,
+      "publishedAt": 1766556800000,
+      "scenes": [
+        "move:cai",
+        "wave:3"
+      ],
+      "boost": 0,
+      "slot": "vleft"
+    },
+    {
+      "id": "v1-11",
+      "text": "你别太离谱",
+      "heat": 4700,
+      "publishedAt": 1766578400000,
+      "scenes": [
+        "phase:mid",
+        "mood:low"
+      ],
+      "boost": 0.1,
+      "slot": "bottom"
+    },
+    {
+      "id": "v1-12",
+      "text": "拿捏了，咔",
+      "heat": 6500,
+      "publishedAt": 1766427200000,
+      "scenes": [
+        "phase:finale",
+        "combo:3"
+      ],
+      "boost": 0,
+      "slot": "left"
+    }
+  ]
+}

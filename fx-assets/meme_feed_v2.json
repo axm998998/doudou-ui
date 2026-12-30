@@ -1,0 +1,163 @@
+{
+  "_note": "占位演示内容：句子为本机编写的联调样例，非真实热梗数据；远程域名备案后由后台真实下发替换。publishedAt 为绝对毫秒，与 MEME_NOW_BASE 同一坐标系。",
+  "version": 2,
+  "halfLifeHours": 36,
+  "heatRef": 12000,
+  "fatigueHalfLifeHours": 6,
+  "sceneFloor": 0.15,
+  "weights": {
+    "heat": 0.32,
+    "fresh": 0.26,
+    "scene": 0.32,
+    "boost": 0.1,
+    "fatigue": 0.55
+  },
+  "items": [
+    {
+      "id": "v2-01",
+      "text": "咚，包的",
+      "heat": 6300,
+      "publishedAt": 1766585600000,
+      "scenes": [
+        "mode:duel",
+        "phase:open",
+        "move:momo"
+      ],
+      "boost": 0.1,
+      "slot": "bottom"
+    },
+    {
+      "id": "v2-02",
+      "text": "呼，舒坦了",
+      "heat": 4500,
+      "publishedAt": 1766276000000,
+      "scenes": [
+        "phase:open",
+        "combo:0"
+      ],
+      "boost": 0,
+      "slot": "left"
+    },
+    {
+      "id": "v2-03",
+      "text": "咻，一整个爱住",
+      "heat": 9900,
+      "publishedAt": 1766599280000,
+      "scenes": [
+        "mode:duel",
+        "move:chui"
+      ],
+      "boost": 0.2,
+      "slot": "right"
+    },
+    {
+      "id": "v2-04",
+      "text": "啪，听劝",
+      "heat": 3800,
+      "publishedAt": 1766060000000,
+      "scenes": [
+        "phase:mid",
+        "move:qin"
+      ],
+      "boost": 0,
+      "slot": "vright"
+    },
+    {
+      "id": "v2-05",
+      "text": "咔，格局打开",
+      "heat": 7200,
+      "publishedAt": 1766513600000,
+      "scenes": [
+        "phase:mid",
+        "move:nie",
+        "combo:2"
+      ],
+      "boost": 0.05,
+      "slot": "vleft"
+    },
+    {
+      "id": "v2-06",
+      "text": "我勒个豆",
+      "heat": 8600,
+      "publishedAt": 1766564000000,
+      "scenes": [
+        "phase:finale",
+        "rank:high"
+      ],
+      "boost": 0.15,
+      "slot": "bottom"
+    },
+    {
+      "id": "v2-07",
+      "text": "咚，班味退散",
+      "heat": 3000,
+      "publishedAt": 1766594600000,
+      "scenes": [
+        "phase:finale",
+        "mood:high"
+      ],
+      "boost": 0,
+      "slot": "left"
+    },
+    {
+      "id": "v2-08",
+      "text": "呼，偷偷卷起来",
+      "heat": 5800,
+      "publishedAt": 1766470400000,
+      "scenes": [
+        "mode:duel",
+        "combo:1"
+      ],
+      "boost": 0.25,
+      "slot": "right"
+    },
+    {
+      "id": "v2-09",
+      "text": "啪，稳稳拿捏",
+      "heat": 4900,
+      "publishedAt": 1766340800000,
+      "scenes": [
+        "move:cai",
+        "wave:5"
+      ],
+      "boost": 0,
+      "slot": "vright"
+    },
+    {
+      "id": "v2-10",
+      "text": "咻，今天也在状态线",
+      "heat": 7700,
+      "publishedAt": 1766589200000,
+      "scenes": [
+        "phase:open",
+        "wave:1"
+      ],
+      "boost": 0.1,
+      "slot": "vleft"
+    },
+    {
+      "id": "v2-11",
+      "text": "咔，收放自如",
+      "heat": 2700,
+      "publishedAt": 1766578400000,
+      "scenes": [
+        "phase:mid",
+        "rank:mid"
+      ],
+      "boost": 0,
+      "slot": "bottom"
+    },
+    {
+      "id": "v2-12",
+      "text": "呼，画完这一笔",
+      "heat": 6900,
+      "publishedAt": 1766597120000,
+      "scenes": [
+        "phase:finale",
+        "mood:low"
+      ],
+      "boost": 0.05,
+      "slot": "left"
+    }
+  ]
+}
